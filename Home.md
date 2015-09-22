@@ -1,6 +1,6 @@
-# **CUSTOM ANNOTATIONS:**
+### # **CUSTOM ANNOTATIONS:**
 
-## * Requirements
+## Requirements
    * Test suite with all basic test components
    * Enable method level info for all the test methods to avoid recursive logging
    * Report generation after test case execution
