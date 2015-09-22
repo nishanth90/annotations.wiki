@@ -1,4 +1,4 @@
-### # **CUSTOM ANNOTATIONS:**
+### **CUSTOM ANNOTATIONS:**
 
 ## Requirements
    * Test suite with all basic test components
